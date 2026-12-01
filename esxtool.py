@@ -133,8 +133,7 @@ def _validate_file(path: str) -> str:
 
 def main() -> None:
     description = (
-        f"\n{console.CYAN}ESX Tool{console.RESET} "
-        f"Version {VERSION} - ESX file manipulation tool"
+        f"\n{console.CYAN}ESX Tool v{VERSION}{console.RESET} - ESX file manipulation tool"
     )
     parser = argparse.ArgumentParser(description=description)
     group = parser.add_mutually_exclusive_group(required=True)
